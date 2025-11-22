@@ -1,0 +1,22 @@
+[ IoT Sensors ] 
+    │
+    ▼
+[ Data Collection / IoT Gateway ]
+    │
+    ▼
+[ Data Preprocessing ]
+    - Cleaning missing values
+    - Normalization / scaling
+    - Feature selection
+    │
+    ▼
+[ AI Model (Random Forest / LSTM) ]
+    │
+    ▼
+[ Crop Yield Predictions ]
+    │
+    ▼
+[ Farmer Dashboard / Irrigation Control System ]
+    - Alerts for irrigation
+    - Fertilizer recommendations
+    - Yield forecasting
